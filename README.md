@@ -1,2 +1,4 @@
 # maze-search-visualizer
-Graphical visualization of maze search algorithms 
+Maze Search Algorithm Visualizer using Python and pygame.
+Visualizes BFS and DFS exploring a maze step-by-step.
+
